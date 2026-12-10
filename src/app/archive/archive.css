@@ -1,23 +1,4 @@
-ul {
-  list-style: none;
-  padding: 0;
-}
-
-li {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: 10px 0;
-  padding: 10px;
-  background-color: white;
-  border: 1px solid #cccccc;
-  max-width: 500px;
-}
-
-button {
-  padding: 8px 15px;
-  background-color: #c62828;
-  color: white;
-  border: none;
-  cursor: pointer;
+mat-card {
+  max-width: 600px;
+  margin-bottom: 10px;
 }

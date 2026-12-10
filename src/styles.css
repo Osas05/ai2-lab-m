@@ -1,5 +1,8 @@
+html, body {
+  height: 100%;
+}
+
 body {
-  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55734");
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
 }

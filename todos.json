@@ -1,4 +1,26 @@
 {
-  "todos": [],
+  "todos": [
+    {
+      "title": "task 1000",
+      "deadline": "2026-12-05",
+      "completed": true,
+      "archived": true,
+      "id": "Cr7eAsg9kYY"
+    },
+    {
+      "title": "task 1001",
+      "deadline": "2026-12-06",
+      "completed": true,
+      "archived": false,
+      "id": "0GtBy9sNh3Y"
+    },
+    {
+      "title": "task 1002",
+      "deadline": "2026-12-07",
+      "completed": false,
+      "archived": false,
+      "id": "ioK3cTrz3R4"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

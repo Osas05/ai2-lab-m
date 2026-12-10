@@ -1,11 +1,26 @@
-<header>
+<mat-toolbar>
   <h1>Backend-Based Task Manager</h1>
 
-  <nav>
-    <a routerLink="/tasks">Tasks</a>
-    <a routerLink="/archive">Archive</a>
-  </nav>
-</header>
+  <div class="spacer"></div>
+
+  <mat-chip-listbox>
+    <a mat-chip-option
+       routerLink="/tasks"
+       routerLinkActive="active"
+       #rlaTasks="routerLinkActive"
+       [selected]="rlaTasks.isActive">
+      Tasks
+    </a>
+
+    <a mat-chip-option
+       routerLink="/archive"
+       routerLinkActive="active"
+       #rlaArchive="routerLinkActive"
+       [selected]="rlaArchive.isActive">
+      Archive
+    </a>
+  </mat-chip-listbox>
+</mat-toolbar>
 
 <div class="router-outlet">
   <router-outlet></router-outlet>
